@@ -1,0 +1,25 @@
+{
+  "name": "ERASED #0019",
+  "symbol": "ERASED",
+  "description": "ERASED \u2014 The NFT death game where only the ruthless survive.",
+  "image": "https://example.com/assets/images/19.png",
+  "attributes": [
+    {
+      "trait_type": "Status",
+      "value": "Active"
+    },
+    {
+      "trait_type": "HP",
+      "value": 100
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "19.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
